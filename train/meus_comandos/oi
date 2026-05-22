@@ -1,0 +1,2 @@
+#!/bin/bash
+   echo "Funcionou! Você está em $(pwd)"

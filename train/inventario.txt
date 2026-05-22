@@ -1,0 +1,17 @@
+./segredo.txt
+./frutas.txt
+./docs/personal/metas_2026.txt
+./docs/personal/buy_list.txt
+./docs/works/sheets.txt
+./docs/works/relatorio.txt
+./docs/works/email_important.txt
+./log.txt
+./frutas_ordenadas.txt
+./inventario.txt
+./backup/personal/metas_2026.txt
+./backup/personal/buy_list.txt
+./backup/old_buy_list.txt
+./backup/works/sheets.txt
+./backup/works/email.txt
+./backup/works/relatorio.txt
+./backup/buy_list.txt

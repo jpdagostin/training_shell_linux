@@ -1,0 +1,12 @@
+arroz
+feijao
+leitei
+pao
+cafe
+ovos
+banana
+maca
+queijo
+manteiga
+biscoito
+chocolate
